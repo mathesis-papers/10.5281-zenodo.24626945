@@ -1,0 +1,138 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 896517,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e3c392b39a07ec9d60c55753d9ff5140bd24a830343c83e139c94fbb350c9794",
+      "sha256": "e3c392b39a07ec9d60c55753d9ff5140bd24a830343c83e139c94fbb350c9794"
+    },
+    "source": {
+      "bytes": 312433,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "0da223c03ce19fdb473b6c5b9a8b4be65effc647bc8817e67e7d607ca96ff3d0",
+      "sha256": "0da223c03ce19fdb473b6c5b9a8b4be65effc647bc8817e67e7d607ca96ff3d0"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Scientific discovery is defined by the ability to recognize the boundaries of existing knowledge, decide which questions matter, and establish new truths that a scholarly community can inspect and build upon. As foundation models and neural theorem provers shift theoretical research from proof scarcity toward automated abundance, artificial intelligence is moving from a passive assistant to an active partner in discovery. Yet full autonomy without human guidance or formal grounding faces a sharp failure mode: unguided agents generate locally plausible \"scientific slop\" whose global logic collapses, while unchecked theorem provers produce opaque formal code (\"proof indigestion\") that outpaces human comprehension. Here we introduce a verification-centered, human-in-the-loop methodology for automated scientific discovery and evaluate it on its strictest deductive proving ground across mathematics, quantum information, mathematical physics and theoretical computer science. Specifically, human researchers provide scientific direction (from sharp open conjectures to embryonic conceptual intuitions), redirect false premises and evaluate the readable proof. An open, model-agnostic orchestration harness stores authoritative state outside any single model and coordinates derivation, counterexample search, cold cross-family adversarial critique and four anti-inflation Lean 4 admission gates. Internal review translates disputed claims into executable verification targets, while direct collaboration with living domain scholars reconnects machine-checked arguments to human understanding. Across 30 public manuscripts evaluated blindly by three independent frontier model families (OpenAI Codex, Anthropic Claude and Google Gemini; 90 evaluations; Kendall concordance W = 0.828), collaborative preprints rank highest under every judge, outperforming autonomous AI-only studies in 260 of 300 cross-cohort comparisons (exact permutation p = 0.0012, 0.0149 and 3.2 × 10⁻⁵), matching sound human-only arXiv preprints with 2.3- to 4.2-fold narrower overall dispersion and carrying formal or certified checks in all ten papers versus one of ten human preprints and none of ten autonomous studies. A controlled ablation over 20 real mathematical claims shows that enforcing an executable counterexample witness eliminates false-positive \"review slop\" while retaining high flaw recall, and an audit of 24,925 public formal-gate contributions documents systematic pre-admission rejection and multi-commit repair. Together with 17 collaborative arXiv preprints (16 with external coauthors), 177 proof-checking scholars and an instrumented 33-hour research trace, these results show how human-guided, verification-centered automation can expand the frontier of rigorous scientific knowledge.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Chloe Chew"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Abigail Deng"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Zongzhe Huang"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Louis Li"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Rona Liang"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Kai Huei Lim"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Kai Wei Lim"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Yitian Liu"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Wen Niu"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Jianwei Su"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Calvin Tan"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haylee Wang"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Jason Wang"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Shining Wang"
+      },
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore; National University of Singapore, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "changelog": "Initial public methodology release (`24` A4 pages, SHA-256 `e3c392b39a07ec9d60c55753d9ff5140bd24a830343c83e139c94fbb350c9794`).\n\n- Expanded blinded external benchmark to $N = 30$ public manuscripts ($n = 10$ per cohort) across three named frontier model families (OpenAI Codex `gpt-6.1-sol`, Anthropic Claude `claude-opus-5-5`, and Google Gemini; 90 evaluations; Kendall $W = 0.828$; exact 184,756-split permutation tests).\n- Added controlled 20-claim mechanistic ablation comparing single-family prose review, cross-family prose union/intersection, and an executable counterexample obligation gate (FPR $30\\% \\to 0\\%$, precision $100\\%$, F1 $94.7\\%$), archiving all 20 executable Python verification scripts.\n- Added large-scale public admission-gate audit of 24,925 completed Lean 4 contributions (and 1,000 recent consecutive PRs) in `the-omega-institute/trureturing`.\n- Integrated 78 external references including 2026 scholarly discourse on scientific slop, proof indigestion, and peer-review obligation thresholds.\n- Standardized author affiliations (`ChronoAI Pte Ltd, Singapore`; Wenlin Zhang additionally `National University of Singapore, Singapore`, alphabetical order by surname) and AI usage statement.",
+    "concept_doi": "10.5281/zenodo.24626945",
+    "current_version": 1,
+    "doi": "10.5281/zenodo.24626946",
+    "issues_url": "https://github.com/mathesis-papers/human-in-the-loop-automated-research/issues",
+    "kind": "methodology",
+    "lean_source": null,
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 896517,
+      "sha256": "e3c392b39a07ec9d60c55753d9ff5140bd24a830343c83e139c94fbb350c9794",
+      "url": "/api/v1/collected-papers/human-in-the-loop-automated-research/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-28T12:08:18.206010634Z",
+    "record": "human-in-the-loop-automated-research",
+    "repository_name": "10.5281-zenodo.24626945",
+    "repository_url": "https://github.com/mathesis-papers/human-in-the-loop-automated-research",
+    "source": {
+      "bytes": 312433,
+      "sha256": "0da223c03ce19fdb473b6c5b9a8b4be65effc647bc8817e67e7d607ca96ff3d0",
+      "url": "/api/v1/collected-papers/human-in-the-loop-automated-research/files/source?version=1"
+    },
+    "title": "Human-in-the-Loop Automated Research: Verification-Centered Scientific Discovery",
+    "version_label": "v1.0",
+    "versions": [
+      {
+        "archive": {
+          "concept_doi": "10.5281/zenodo.24626945",
+          "doi": "10.5281/zenodo.24626946"
+        },
+        "changelog": "Initial public methodology release (`24` A4 pages, SHA-256 `e3c392b39a07ec9d60c55753d9ff5140bd24a830343c83e139c94fbb350c9794`).\n\n- Expanded blinded external benchmark to $N = 30$ public manuscripts ($n = 10$ per cohort) across three named frontier model families (OpenAI Codex `gpt-6.1-sol`, Anthropic Claude `claude-opus-5-5`, and Google Gemini; 90 evaluations; Kendall $W = 0.828$; exact 184,756-split permutation tests).\n- Added controlled 20-claim mechanistic ablation comparing single-family prose review, cross-family prose union/intersection, and an executable counterexample obligation gate (FPR $30\\% \\to 0\\%$, precision $100\\%$, F1 $94.7\\%$), archiving all 20 executable Python verification scripts.\n- Added large-scale public admission-gate audit of 24,925 completed Lean 4 contributions (and 1,000 recent consecutive PRs) in `the-omega-institute/trureturing`.\n- Integrated 78 external references including 2026 scholarly discourse on scientific slop, proof indigestion, and peer-review obligation thresholds.\n- Standardized author affiliations (`ChronoAI Pte Ltd, Singapore`; Wenlin Zhang additionally `National University of Singapore, Singapore`, alphabetical order by surname) and AI usage statement.",
+        "pdf": {
+          "bytes": 896517,
+          "sha256": "e3c392b39a07ec9d60c55753d9ff5140bd24a830343c83e139c94fbb350c9794",
+          "url": "/api/v1/collected-papers/human-in-the-loop-automated-research/files/pdf?version=1"
+        },
+        "published_on": "2026-11-28T12:08:18.206010634Z",
+        "revision": "1",
+        "source": {
+          "bytes": 312433,
+          "sha256": "0da223c03ce19fdb473b6c5b9a8b4be65effc647bc8817e67e7d607ca96ff3d0",
+          "url": "/api/v1/collected-papers/human-in-the-loop-automated-research/files/source?version=1"
+        },
+        "version_label": "v1.0"
+      }
+    ],
+    "work": "human-in-the-loop-automated-research"
+  }
+}
